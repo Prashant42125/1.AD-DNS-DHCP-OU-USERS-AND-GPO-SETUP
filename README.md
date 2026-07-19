@@ -32,7 +32,7 @@ Complete Active Directory lab setup on Windows Server 2022 — including DNS, DH
 
 ## 🏗️ Architecture Diagram
 
-<img src="[https://github.com/Prashant42125/AD-DNS-DHCP-OU-USERS-AND-GPO-SETUP/Architecture_Diagram.png](https://github.com/Prashant42125/1.AD-DNS-DHCP-OU-USERS-AND-GPO-SETUP/blob/main/Architecture%20Diagram.png)" width="700px"/>
+<img src="https://github.com/Prashant42125/1.AD-DNS-DHCP-OU-USERS-AND-GPO-SETUP/blob/main/Architecture%20Diagram.png" width="700px"/>
 
 ---
 
